@@ -1,16 +1,35 @@
-## Hi there 👋
+ Hi there, I'm Priya Maurya! 👋
 
-<!--
-**Priya-Maurya78/Priya-Maurya78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 🎓 BCA Student | Aspiring Cloud Engineer ☁️
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA final-year student passionate about Cloud Computing and emerging technologies. I am currently learning AWS and exploring cloud services to build my technical skills.
+
+👩‍💻 About Me
+
+- 🎓 Pursuing Bachelor of Computer Applications (BCA).
+- ☁️ Interested in Cloud Computing and AWS.
+- 🌱 Currently learning AWS Cloud Services.
+- 💻 Exploring Linux, Git and GitHub.
+- 🚀 Working on improving my technical and practical skills.
+- 🎯 Aspiring to build a career as a Cloud Engineer.
+- 🛠️ Skills & Technologies
+
+- AWS Cloud
+- Cloud Computing
+- Linux (Learning)
+- Git & GitHub
+
+ 📚 My Goals
+
+- Build practical AWS projects.
+- Improve my cloud computing knowledge.
+- Learn DevOps fundamentals.
+- Gain hands-on technical experience.
+
+ 🤝 Let's Connect
+
+I'm always interested in learning new technologies and exploring opportunities in Cloud Computing.
+
+Thanks for visiting my profile! 😊
